@@ -1,7 +1,7 @@
 // This project is proprietary software. All rights reserved.
 // See the LICENSE file in the project root for details.
 //
-// Copyright (c) 2026 Florian Reuth <git@florianreuth.de>
+// Copyright (c) 2026-2027 Florian Reuth <git@florianreuth.de>
 
 import type { Booth, Floor, FloorLabel, FloorPlan, FloorShape, Id } from "../types.ts";
 import { DEFAULT_BOOTH_SIZE } from "./defaults.ts";

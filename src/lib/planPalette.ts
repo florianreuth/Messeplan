@@ -1,7 +1,7 @@
 // This project is proprietary software. All rights reserved.
 // See the LICENSE file in the project root for details.
 //
-// Copyright (c) 2026 Florian Reuth <git@florianreuth.de>
+// Copyright (c) 2026-2027 Florian Reuth <git@florianreuth.de>
 
 // Plan colors come from the data and are chosen for a light background. In dark mode the neutral tones are
 // replaced, deliberately chosen custom colors stay but are faded. Both variants are emitted as CSS custom

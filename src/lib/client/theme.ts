@@ -1,7 +1,7 @@
 // This project is proprietary software. All rights reserved.
 // See the LICENSE file in the project root for details.
 //
-// Copyright (c) 2026 Florian Reuth <git@florianreuth.de>
+// Copyright (c) 2026-2027 Florian Reuth <git@florianreuth.de>
 
 export const THEME_KEY = "messeplan-theme";
 export const THEME_COLORS = { light: "#1a2947", dark: "#171717" } as const;
